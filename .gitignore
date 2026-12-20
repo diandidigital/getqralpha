@@ -7,6 +7,9 @@ dist/
 dist-ssr/
 *.local
 
+# Vercel
+.vercel/
+
 # Tests
 coverage/
 
